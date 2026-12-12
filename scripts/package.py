@@ -1,7 +1,12 @@
 """Validate the static source and build the download package and print HTML."""
 from pathlib import Path
-import re,zipfile
+import re,zipfile,shutil
 R=Path(__file__).resolve().parents[1]
+# Stage the interactive guide and social preview with the generated downloads.
+site=R/'_site'
+(site/'assets').mkdir(parents=True,exist_ok=True)
+for name in ['field.css','field.js','assets/social-preview.png','robots.txt','sitemap.xml']:
+ shutil.copyfile(R/name,site/name)
 html=(R/'index.html').read_text(encoding='utf-8')
 ids=re.findall(r'id="chapter-(\d+)"',html)
 assert ids==[f'{i:02d}' for i in range(1,25)]
