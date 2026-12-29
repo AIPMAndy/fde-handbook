@@ -12,11 +12,11 @@
 ## 这是什么
 
 Forward Deployed Engineer（前线部署工程师）｜从业务需求到可验收的 AI 系统。
-在线学习站https://aipmandy.github.io/fde-handbook/ · AI 酋长 Andyhttps://metaver.vip/ · 公司官网https://www.a6no1.cn/ · 微信 AIPMAndy · GitHubhttps://github.com/AIPMAndy
+在线学习站https://aipmandy.github.io/fde-handbook/ · AI酋长Andyhttps://metaver.vip/ · 公司官网https://www.a6no1.cn/ · 微信 AIPMAndy · GitHubhttps://github.com/AIPMAndy
 
 ## 主要页面
 
-- [FDE 保姆级攻略 | AI 酋长 Andy](https://aipmandy.github.io/fde-handbook/)
+- [FDE 保姆级攻略 | AI酋长Andy](https://aipmandy.github.io/fde-handbook/)
 
 ## 内容目录
 

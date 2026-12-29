@@ -189,7 +189,7 @@
   "相关项目：": "Related project",
   "Claude Code 中文教程：Agent 实战手册": "Claude Code agent handbook",
   "（本项目新增客户交付、真实评测与职业路线，而非重复该教程）。": ". This guide adds client delivery, evaluation and career planning.",
-  "AI 酋长 Andy · 微信 AIPMAndy ·": "Andy · WeChat AIPMAndy ·",
+  "AI酋长Andy · 微信 AIPMAndy ·": "Andy · WeChat AIPMAndy ·",
   "个人官网": "Personal site",
   "星觉科技": "Company site",
   "免费学习无需加微信；咨询与企业合作为自愿选择。独立原创学习项目，非 Anthropic、OpenAI 或 Palantir 官方教材，不提供官方证书；教学案例与模拟数据不是生产结果。": "Free independent learning guide. No official affiliation or certification. The simulated cases are for practice. Consulting is optional."

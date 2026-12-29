@@ -28,7 +28,7 @@ def clean(s):
 def section(name):
  return re.search(r'<section id="'+name+r'">(.*?)</section>',html,re.S).group(1)
 css='@page{size:A4;margin:17mm 18mm 18mm}body{font:11pt/1.55 "Noto Sans CJK SC",sans-serif;color:#172126}a{color:#17614e;overflow-wrap:anywhere}h1{font-size:32pt}h2{font-size:21pt;line-height:1.3}h3{font-size:13pt}p{margin:2mm 0}.sheet{break-before:page}.prompt{border-left:3px solid #17614e;background:#f1f5f1;padding:3mm}.tag{font-size:9pt;color:#17614e;padding:0 4px}.small{font-size:9pt}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
-cover='<h1>FDE 保姆级攻略</h1><p>从需求发现到可验收的 AI 系统</p><p>24 章 · 5 个教学案例 · 30 天学习计划 · 12 周交付训练</p><p>AI 酋长 Andy · 微信 AIPMAndy · <a href="https://metaver.vip/">个人官网</a> · <a href="https://www.a6no1.cn/">星觉科技</a></p><p>独立原创，非官方教材；模拟案例不是生产结果。</p><h2>目录</h2>'
+cover='<h1>FDE 保姆级攻略</h1><p>从需求发现到可验收的 AI 系统</p><p>24 章 · 5 个教学案例 · 30 天学习计划 · 12 周交付训练</p><p>AI酋长Andy · 微信 AIPMAndy · <a href="https://metaver.vip/">个人官网</a> · <a href="https://www.a6no1.cn/">星觉科技</a></p><p>独立原创，非官方教材；模拟案例不是生产结果。</p><h2>目录</h2>'
 toc=[]
 for i,s in zip(ids,lessons):
  title=re.search(r'</span>([^<]+)<span class="tag">',s).group(1)
