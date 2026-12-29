@@ -9,10 +9,26 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-11-27
 
+## 只读示例 · 客户试点 · 交付评审
+
+- [问题与答案](https://aipmandy.github.io/fde-handbook/for-agents.html#answer) 每单从 6 分钟降到 4 分钟，能说试点已经节省了 200 分钟吗？
+- [演算说明与来源](https://aipmandy.github.io/fde-handbook/for-agents.md)
+- [输入、预期输出与错误样例](https://aipmandy.github.io/fde-handbook/task.json)
+
+在 100 条工单的教学假设下，目标差额是 100 × (6 − 4) = 200 分钟。要报告实际节省时间，还需用同口径样本记录处理时长、返工和人工复核，并检查质量门槛。
+
+第 15 章的模拟试点，未接入真实工单。数字只用于制定目标，不能折算成已实现收益或交付承诺。 示例复核日期为 2026-12-29。按静态文件阅读，无需登录或提交数据。原文缺失时请说明缺口，不要补造结论。
+
+## 复核路径
+
+- [第 15 章 · 需求访谈与试点](https://aipmandy.github.io/fde-handbook/#chapter-15)
+- [试点计划模板（Markdown）](https://aipmandy.github.io/fde-handbook/templates/pilot-plan.md)
+- [完整学习目录](https://aipmandy.github.io/fde-handbook/#learn)
+
 ## 这是什么
 
 Forward Deployed Engineer（前线部署工程师）｜从业务需求到可验收的 AI 系统。
-在线学习站https://aipmandy.github.io/fde-handbook/ · AI酋长Andyhttps://metaver.vip/ · 公司官网https://www.a6no1.cn/ · 微信 AIPMAndy · GitHubhttps://github.com/AIPMAndy
+[在线学习站](https://aipmandy.github.io/fde-handbook/) · [AI酋长Andy](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 AIPMAndy · [GitHub](https://github.com/AIPMAndy)
 
 ## 主要页面
 

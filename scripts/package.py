@@ -5,7 +5,7 @@ R=Path(__file__).resolve().parents[1]
 # Stage the interactive guide and social preview with the generated downloads.
 site=R/'_site'
 (site/'assets').mkdir(parents=True,exist_ok=True)
-for name in ['field.css','field.js','assets/social-preview.png','robots.txt','sitemap.xml']:
+for name in ['field.css','field.js','assets/social-preview.png','robots.txt','sitemap.xml']+['for-agents.html', 'for-agents.md', 'task.json', 'example-note.css']:
  shutil.copyfile(R/name,site/name)
 html=(R/'index.html').read_text(encoding='utf-8')
 ids=re.findall(r'id="chapter-(\d+)"',html)

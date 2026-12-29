@@ -1,0 +1,49 @@
+{
+  "id": "fde-pilot",
+  "language": "zh-CN",
+  "mode": "read-only",
+  "reviewed": "2026-12-29",
+  "audience": "客户试点 · 交付评审",
+  "question": "每单从 6 分钟降到 4 分钟，能说试点已经节省了 200 分钟吗？",
+  "answer": "在 100 条工单的教学假设下，目标差额是 100 × (6 − 4) = 200 分钟。要报告实际节省时间，还需用同口径样本记录处理时长、返工和人工复核，并检查质量门槛。",
+  "scope": "第 15 章的模拟试点，未接入真实工单。数字只用于制定目标，不能折算成已实现收益或交付承诺。",
+  "procedure": "工单数乘以基线与目标的分钟差。保留负差额，表示目标用时更长。实测节省时间保持为空。",
+  "input": {
+    "tickets": 100,
+    "baseline_min": 6,
+    "target_min": 4
+  },
+  "expected_output": {
+    "target_gap_min": 200,
+    "observed_saving_min": null
+  },
+  "invalid_example": {
+    "input": {
+      "tickets": 100,
+      "baseline_min": null,
+      "target_min": 4
+    },
+    "error": "missing_baseline",
+    "recovery": "缺少基线或有效工单时，先补同口径、经授权的匿名样本，不给出收益数字。"
+  },
+  "next_step": "在试点计划里写下负责人、质量阈值和停止条件，并把返工时间放进测量口径。",
+  "sources": [
+    {
+      "title": "第 15 章 · 需求访谈与试点",
+      "href": "index.html#chapter-15"
+    },
+    {
+      "title": "试点计划模板（Markdown）",
+      "href": "templates/pilot-plan.md"
+    },
+    {
+      "title": "完整学习目录",
+      "href": "index.html#learn"
+    }
+  ],
+  "page": "for-agents.html#answer",
+  "source_format": "for-agents.md",
+  "guide": "index.html",
+  "canonical": "https://aipmandy.github.io/fde-handbook/for-agents.html",
+  "notes": "相对链接从本文件所在目录解析。只读取和计算，缺失或冲突时停止推断。示例文件不接受提交。"
+}
