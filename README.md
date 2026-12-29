@@ -2,9 +2,9 @@
 
 **Forward Deployed Engineer（前线部署工程师）｜从业务需求到可验收的 AI 系统。**
 
-[在线学习站](https://aipmandy.github.io/fde-handbook/) · [AI 酋长 Andy](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
+[在线学习站](https://aipmandy.github.io/fde-handbook/) · [AI酋长Andy](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
 
-AI 酋长 Andy · 微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费学习无需添加微信，咨询和合作完全自愿。
+AI酋长Andy · 微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费学习无需添加微信，咨询和合作完全自愿。
 
 独立原创、非官方项目；不提供 Anthropic、OpenAI 或其他机构的官方认证。不包含受限课件。初始参考为 Claude Partner FDE 学习路径，原页面访问受限，课程结构来自第三方公开报道，能力框架与官方招聘、公开文档交叉核对。核查日期：2026-11-25。
 
